@@ -1,0 +1,45 @@
+.editProfilePanel{
+    position: fixed;
+    top: 0;
+    visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 90dvh;
+    width: 25%;
+    background-color: rgb(51, 37, 73) ;
+    transition: transform 0.5s ease;
+    color: white;
+    padding: 20px;
+    
+}
+
+.editTitle{
+    display: flex;
+    justify-self: center;
+    color: white;
+    margin: 20px;
+}
+
+.editInput{
+    width: 50%;
+    padding: 5px;
+    border:none ;
+    border-bottom: 2px rgb(255, 255, 255) solid;
+    background: none;
+    color: white;
+}
+
+#backEditBtn{
+    position: absolute;
+    top: 0;
+    left: 0;
+     background: none;
+    border: none;
+    color: rgb(246, 240, 254);
+    font-size: 2rem;
+    transition: color 0.3s ease;
+}
+
+#backEditBtn:hover{
+    color: blueviolet;
+}

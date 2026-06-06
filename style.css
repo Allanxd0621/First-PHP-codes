@@ -1,0 +1,71 @@
+.body{
+    height: 100dvh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+h2{
+    display: flex;
+    justify-content: center;
+    justify-self: center;
+}
+
+.signPanel{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(158, 140, 193);
+    font-size: larger;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 12px;
+    box-shadow: 10px 8px 12px;
+    
+    
+
+
+}
+
+input{
+    padding: 10px;
+    border-radius: 12px;
+    border: none;
+    margin-bottom:1rem ;
+    width: 20rem;
+    
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+button{
+    padding:5px;
+    border: none;
+    transition: box-shadow 0.3s ease , color 0.3s ease, transform 0.3s ease , background-color 0.3s ease ,border 1.3s ease, border-radius 0.8s ease;
+    background-color: rgb(166, 122, 207);
+    color: white;
+    border: solid;
+    margin-top: 3rem;
+    font-weight: bolder;
+    font-size: larger;
+    
+}
+
+button:hover{
+    box-shadow: 5px 2px 4px rgb(96, 63, 96);
+    color: black;
+    transform: scale(1.0.5);
+    background-color: azure;
+    border-radius: 12px;
+    border: violet solid;
+}
